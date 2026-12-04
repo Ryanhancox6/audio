@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #111318;
+  color: #e8e8ec;
+  line-height: 1.5;
+}
+
+header {
+  text-align: center;
+  padding: 70px 20px 50px;
+  background: linear-gradient(135deg, #2b1a4a, #111318 70%);
+}
+
+.tag {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  color: #b9a4ff;
+}
+
+h1 {
+  font-size: 46px;
+  margin: 8px 0;
+}
+
+.sub {
+  color: #9a9aa8;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  gap: 22px;
+}
+
+.card {
+  background: #1b1e26;
+  border: 1px solid #2a2e3a;
+  border-radius: 14px;
+  padding: 24px 26px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: #7c5cff;
+}
+
+.num {
+  font-size: 13px;
+  font-weight: bold;
+  color: #7c5cff;
+}
+
+h2 {
+  font-size: 22px;
+  margin: 4px 0 14px;
+}
+
+.info {
+  color: #9a9aa8;
+  font-size: 14px;
+  margin: -8px 0 14px;
+}
+
+audio {
+  width: 100%;
+}
+
+.downloads {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.downloads span {
+  font-size: 13px;
+  color: #9a9aa8;
+  margin-right: 4px;
+}
+
+.downloads a {
+  font-size: 13px;
+  color: #e8e8ec;
+  text-decoration: none;
+  background: #2a2e3a;
+  padding: 5px 12px;
+  border-radius: 20px;
+  transition: background 0.2s;
+}
+
+.downloads a:hover {
+  background: #7c5cff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #6c6c78;
+  font-size: 13px;
+}
